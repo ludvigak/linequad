@@ -1,4 +1,4 @@
-function [w1, w3, w5, specquad_needed] = line3_near_weights(tj, wj, xj, yj, zj, X, Y, Z, varargin)
+function [w1, w3, w5, specquad_needed, all_roots] = line3_near_weights(tj, wj, xj, yj, zj, X, Y, Z, varargin)
 %
 % [w1, w3, w5, specquad_needed] = line3_near_weights(tj, wj, xj, yj, zj, X, Y, Z, [rho])
 %

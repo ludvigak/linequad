@@ -23,3 +23,9 @@ Then run one of the examples (while still in the `matlab` directory):
 
 * The programs in `matlab/examples` demo the basics of the 3D line quadrature.
 * The programs in `matlab/examples-paper` can be used to reproduce all the results (2D and 3D) shown in the paper.
+
+## Improved version
+
+An improvement to this method has been proposed in [Stabilizing the singularity swap quadrature for near-singular line integrals](https://arxiv.org/abs/2509.23881) by D. Krantz, A. H. Barnett and A.-K. Tornberg. 
+
+Code at [davidkrantz/tssq-matlab](https://github.com/davidkrantz/tssq-matlab)
